@@ -1,1 +1,22 @@
-
+{
+  "schemaVersion": 1,
+  "id": "salimfps",
+  "version": "${version}",
+  "name": "SalimFPS",
+  "description": "A Fabric performance and FPS optimization mod.",
+  "authors": ["SalimFPS"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.salimfps.SalimFPS"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
